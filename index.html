@@ -92,6 +92,52 @@
 @media(max-width:600px){.valet-hero{padding:18px 16px}.valet-hero h2{font-size:21px}.valet-facts{grid-template-columns:1fr}.valet-facts div{display:grid;grid-template-columns:1fr 1.3fr;align-items:center;gap:10px}.valet-facts dd{margin:0;font-size:21px}.valet-route{padding:16px}.valet-costs{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+
+#daily-plan{--dp-ink:#193d36;--dp-green:#1c6656;--dp-line:#e0e9e1;--dp-muted:#50685f;color:var(--dp-ink);margin:8px 0 24px}
+.dp-hero{padding:20px 18px 15px;background:#edf5ec;border:1px solid #dce8dc;border-radius:20px 20px 0 0}
+.dp-kicker{margin:0 0 6px;color:var(--dp-green);font-size:11px;font-weight:850;letter-spacing:.13em}
+.dp-hero h2{margin:0 0 6px;font-size:clamp(24px,6vw,34px);line-height:1.15;letter-spacing:-.04em}
+.dp-hero .dp-lead{margin:0;color:var(--dp-muted);font-size:13px;line-height:1.55}
+.dp-map{height:clamp(210px,34vh,315px);position:relative;isolation:isolate;background:#dfebe4;display:block;font-family:inherit}
+.dp-map .dp-fallback{display:grid;height:100%;place-items:center;margin:0;padding:18px;text-align:center;font-size:14px;color:var(--dp-muted)}
+.dp-mapbar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 12px;background:#edf5ec;border-inline:1px solid #dce8dc;color:#415d51;font-size:11px;min-height:43px}
+.dp-mapbar button,.dp-btn{font:inherit;cursor:pointer;color:#235746;background:#fff;border:1px solid #cfdfd3;border-radius:9px;padding:7px 9px;font-weight:750;white-space:nowrap}
+.dp-mapbar button{min-height:32px}
+.dp-body{background:#fff;border:1px solid var(--dp-line);border-top:0;border-radius:0 0 20px 20px;padding:12px min(3vw,18px) 14px}
+.dp-days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin-bottom:14px}
+.dp-days button{padding:6px 1px;min-height:50px;font:inherit;cursor:pointer;color:#34534a;background:#f0f5ef;border:1px solid #e0ebe0;border-radius:10px}
+.dp-days button[aria-pressed=true]{background:#205e4f;color:white;border-color:#205e4f}
+.dp-days span{display:block;font-size:10px;font-weight:700;letter-spacing:.04em;margin-bottom:3px}
+.dp-days strong{font-size:13px;white-space:nowrap}
+.dp-title-row{display:flex;align-items:baseline;justify-content:space-between;gap:6px}
+.dp-title-row h3{font-size:19px;margin:0;letter-spacing:-.045em}
+.dp-progress{white-space:nowrap;color:var(--dp-muted);font-size:11px;font-weight:800}
+.dp-summary{color:var(--dp-muted);font-size:13px;line-height:1.55;margin:5px 0 12px}
+.dp-stops{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.dp-stop{border:1px solid var(--dp-line);border-radius:14px;padding:9px;display:grid;grid-template-columns:29px minmax(0,1fr) 38px;gap:8px;align-items:start;scroll-margin-top:70px}
+.dp-stop.dp-selected{border-color:#65a88d;background:#f0f8f1;box-shadow:inset 0 0 0 1px #65a88d}
+.dp-stop.dp-done{background:#f7faf7}
+.dp-n,.dp-pin-dot{display:grid;place-items:center;border-radius:50%;background:#236452;color:#fff;font-weight:850;line-height:1}
+.dp-n{width:28px;height:28px;border:0;font:inherit;font-weight:850;font-size:13px}
+button.dp-n{cursor:pointer}
+.dp-pin-dot{width:32px;height:32px;border:2px solid #fff;box-shadow:0 2px 6px #17352b80;font-size:13px}
+.dp-pin-active .dp-pin-dot{background:#9c432f;box-shadow:0 0 0 3px #ffd1a2,0 2px 6px #17352b80}
+.dp-pin-optional .dp-pin-dot{background:#596f64}
+.dp-pin-active.dp-pin-optional .dp-pin-dot{background:#9c432f}
+.dp-caption{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin:0 0 4px;font-size:11px;font-weight:800;color:var(--dp-green)}
+.dp-chip{border-radius:6px;background:#edf4ef;padding:2px 5px;color:#37594e;font-size:10px}
+.dp-chip.dp-fixed{background:#ffecd6;color:#733a22}
+.dp-stop strong{font-size:15px;line-height:1.35;display:block;overflow-wrap:anywhere;letter-spacing:-.02em}
+.dp-stop p{margin:3px 0 0;color:var(--dp-muted);font-size:12px;line-height:1.55;overflow-wrap:anywhere}
+.dp-links{display:flex;gap:4px 7px;flex-wrap:wrap;margin-top:4px;align-items:center}
+.dp-links a{display:inline-flex;align-items:center;padding:5px 0;min-height:30px;color:#1b5d4d;font-size:12px;font-weight:800;text-underline-offset:2px}
+.dp-check{height:38px;width:38px;cursor:pointer;display:grid;place-items:center}
+.dp-check input{appearance:none;display:grid;place-items:center;width:24px;height:24px;border:1.5px solid #648579;border-radius:50%;margin:0;cursor:pointer;background:white}
+.dp-check input:checked{background:#226553;border-color:#226553}
+.dp-check input:checked::after{content:'✓';color:white;font-size:16px;font-weight:900}
+.dp-note{color:#52665c;font-size:11px;line-height:1.5;margin:12px 0 0}
+#daily-plan :focus-visible{outline:2px solid #a04a32;outline-offset:2px}
+.dp-map .leaflet-control-attribution{font-size:9px}
 </style></head><body><header><main style="padding:0 16px"><div>🧳 2026.12 · 가족여행</div><h1>후쿠오카 여행 계획</h1><p>2026.12.27–31 · 항공·렌트 · 쇼핑 · 맛집 · 날씨<br>체크한 항목은 이 기기에 자동 저장돼요.</p></main></header><main><p class="foot"><b>명란은 정말 후쿠오카 명물인가요? 네.</b> 후쿠오카현 공식 관광 안내는 후쿠오카를 명란의 발상지이자 일본 최대 생산·소비 지역으로 소개합니다. <a href="https://www.crossroadfukuoka.jp/en/articles/gourmet" target="_blank" rel="noopener">근거 보기 ↗</a><br>선물은 <b>여럿에게 멘베이</b>, <b>요리 좋아하는 분에게 명란 캔·참치 캔</b>, <b>가까운 분에게 냉장 명란젓</b>을 추천해요. 냉장 명란은 귀국 직전 구입해 보관 온도와 반입 요건을 확인하세요. 하카타역·공항 선물 매장이나 브랜드 직영점에서 찾기 쉽고, 매장별 재고는 달라요.</p><section><h2>📍 숙소와 패션 쇼핑 장소</h2><section id="tax-guide" aria-labelledby="tax-guide-title"><div class="heritage-hero"><span class="heritage-eyebrow">2026.11.1 시행 · 2026.11.2 확인</span><h2 id="tax-guide-title">🧾 일본 면세·한국 귀국 반입 안내</h2><p>12월 여행에는 새 환급 방식이 적용돼요.<br><b>매장에서 세금 포함 결제 → 출국 세관 반출 확인 → 판매점·환급업체가 환급</b></p></div>
 <div class="trip-card"><h3>01 · 매장에서 먼저 면세 구매 등록</h3><ul class="trip-list"><li>단기체류 관광객 등 대상 비거주자(입국 후 6개월 미만, 유효한 체류자격)가 등록 면세점에서 이용해요. <b>여권 원본</b>을 준비하세요.</li><li><b>동일 매장·동일 날짜, 세금 제외 합계 5,000엔 이상.</b> 세금 포함 금액을 결제하고 매장에서 면세 구매 등록을 마쳐야 해요. 일반 영수증만 공항에 가져가서는 면세로 바꿀 수 없어요.</li><li>환급 방법·수수료·입금 시기를 매장에서 확인하고 안내와 영수증을 보관하세요. 세관이 직접 돈을 주는 방식이 아니며 전액·즉시 환급이 보장되지는 않아요.</li></ul></div>
 <div class="trip-card"><h3>02 · 후쿠오카공항에서는 짐을 부치기 전에</h3><p><b>국제선 터미널 3층 남쪽, J–M 카운터 앞</b><br>세관 확인 KIOSK 12대 · 안내 운영시간 06:00–21:00</p><ol class="trip-list"><li><b>수하물 위탁·보안검색 전에</b> 여권과 면세 구매품 전부를 준비해 KIOSK에서 확인하세요.</li><li><b>GREEN</b>이면 확인 완료, <b>RED</b>이면 세관 직원에게 물품 검사를 받으세요.</li><li>반출 확인을 마친 뒤 수하물 위탁 → 보안검색 → 출국심사로 이동하세요.</li></ol><p class="hint">Visit Japan Web으로도 확인할 수 있으나 공항 세관 구역의 지정 Wi-Fi에서 이용해야 해요. 호텔에서 미리 완료하는 절차는 아닙니다. 일본 국내선으로 환승한다면 최종 일본 출국 공항에서 처리하세요. 항공편 출발시간과 대기·검사 시간을 고려해 충분히 여유 있게 도착하세요.</p></div>
@@ -387,7 +433,7 @@ const fashionSection=byTitle('패션 쇼핑 후보');
 const intro=main.querySelector(':scope > .foot');
 const footer=main.querySelector(':scope > .foot:last-child');
 const nav=document.createElement('div');nav.className='page-tabs';nav.setAttribute('role','tablist');nav.setAttribute('aria-label','여행 정보');
-const defs=[['schedule','✈️ 항공·렌트'],['shopping','🛍️ 쇼핑'],['stores','📍 지도·매장'],['heritage','🍜 맛집·노포'],['stay','🏨 숙소·패션'],['tax','🧾 면세'],['weather','🌤️ 날씨·옷차림']];
+const defs=[['itinerary','🗓️ 실제 일정'],['schedule','✈️ 항공·렌트'],['shopping','🛍️ 쇼핑'],['stores','📍 지도·매장'],['heritage','🍜 맛집·노포'],['stay','🏨 숙소·패션'],['tax','🧾 면세'],['weather','🌤️ 날씨·옷차림']];
 const panels={};
 defs.forEach(([id,label])=>{
  const button=document.createElement('button');button.type='button';button.id='tab-'+id;button.textContent=label;button.setAttribute('role','tab');button.setAttribute('aria-controls','panel-'+id);button.dataset.tab=id;nav.append(button);
@@ -464,7 +510,7 @@ function selectTab(id,focus=false){defs.forEach(([key])=>{const b=document.getEl
 nav.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b){selectTab(b.dataset.tab);window.scrollTo({top:0,behavior:'smooth'})}});
 nav.addEventListener('keydown',e=>{const idx=defs.findIndex(([id])=>'tab-'+id===document.activeElement.id);if(idx<0)return;let n;if(e.key==='ArrowRight')n=(idx+1)%defs.length;if(e.key==='ArrowLeft')n=(idx+defs.length-1)%defs.length;if(e.key==='Home')n=0;if(e.key==='End')n=defs.length-1;if(n!==undefined){e.preventDefault();selectTab(defs[n][0],true)}});
 const initialTab=location.hash.slice(1);
-selectTab(defs.some(([id])=>id===initialTab)?initialTab:'schedule');
+selectTab(defs.some(([id])=>id===initialTab)?initialTab:(initialTab?'schedule':'itinerary'));
 
 
 // Reservation details intentionally exclude booking references and personal contact data.
@@ -761,6 +807,200 @@ const valetAnchors=new Set(['departure-checklist','trip-valet','valet-dropoff','
 function showValetAnchor(){const id=location.hash.slice(1);if(!valetAnchors.has(id))return false;selectTab('schedule');requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start'}));return true}
 window.addEventListener('hashchange',()=>{if(showPhotoAnchor()||showRestaurantAnchor()||showValetAnchor())return;const id=location.hash.slice(1);if(!defs.some(([key])=>key===id))return;selectTab(id);if(id==='weather'){weatherActive=true;loadWeather()}window.scrollTo({top:0,behavior:'smooth'})});
 showValetAnchor();
+
+
+(function setupDaily(root, days, places) {
+  root.innerHTML = `<section id="daily-plan" aria-labelledby="daily-plan-title">
+    <div class="dp-hero"><p class="dp-kicker">FUKUOKA · DEC 27–31, 2026</p>
+    <h2 id="daily-plan-title">후쿠오카 실제 일정</h2><p class="dp-lead">날짜를 누르면 지도와 일정표가 함께 바뀌어요.</p></div>
+    <div class="dp-map" aria-label="선택한 날짜의 여행 지도"><p class="dp-fallback">지도를 불러오는 중이에요. 아래 일정과 길찾기는 바로 이용할 수 있어요.</p></div>
+    <div class="dp-mapbar"><span class="dp-map-hint">점선은 방문 순서예요. 실제 경로는 아래 길찾기에서 확인하세요.</span><button type="button" class="dp-fit" hidden>전체 보기</button></div>
+    <div class="dp-body"><div class="dp-days" role="group" aria-label="일정 날짜"></div>
+    <div class="dp-title-row"><h3 class="dp-title" aria-live="polite"></h3><span class="dp-progress" role="status"></span></div>
+    <p class="dp-summary"></p><ol class="dp-stops"></ol>
+    <p class="dp-note">시간은 현지 기준이에요. 추천·선택은 예약이 아니고, 완료 체크는 이 브라우저에만 저장돼요.</p></div>
+  </section>`;
+  const el = sel => root.querySelector(sel);
+  const node = (tag, cls, txt) => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (txt !== undefined) e.textContent = txt;
+    return e;
+  };
+  const mapEl = el('.dp-map'), list = el('.dp-stops'), group = el('.dp-days');
+  const fit = el('.dp-fit'), hint = el('.dp-map-hint');
+  const key = 'fukuoka-daily-done-v1';
+  let done = new Set();
+  try {
+    const items = JSON.parse(localStorage.getItem(key) || '[]');
+    if (Array.isArray(items)) done = new Set(items);
+  } catch {}
+  const current = new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Tokyo', year:'numeric', month:'2-digit', day:'2-digit'}).formatToParts(new Date());
+  const value = type => current.find(part => part.type === type)?.value;
+  let day = value('year') === '2026' && value('month') === '12' ? Math.max(0, days.findIndex(d => d[0] === '12/' + value('day'))) : 0;
+  let map, overlays, pins = new Map(), coords = [], selected = -1;
+  const dayButtons = days.map((d,i) => {
+    const b = node('button');
+    b.type = 'button';
+    b.append(node('span','', 'DAY ' + (i+1)), node('strong','', d[0] + ' ' + d[1]));
+    b.setAttribute('aria-label', d[0] + ' ' + d[1] + '요일: ' + d[2]);
+    b.addEventListener('click', () => {day=i;render();});
+    group.append(b);
+    return b;
+  });
+  function coord(stop) {
+    const q = places[stop[3]];
+    return q && Number.isFinite(q[0]) && Number.isFinite(q[1]) ? q.slice(0,2) : null;
+  }
+  function link(label, href) {
+    const a = node('a','',label);
+    a.href = href;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    return a;
+  }
+  function mark(i, source) {
+    selected = i;
+    Array.from(list.children).forEach((card,j) => card.classList.toggle('dp-selected', i===j));
+    pins.forEach((pin,j) => {
+      pin.getElement()?.classList.toggle('dp-pin-active',j===i);
+      pin.setZIndexOffset(j===i?1000:0);
+    });
+    if (source==='map') {
+      list.children[i]?.scrollIntoView({block:'nearest'});
+    } else if (map && pins.has(i)) {
+      const point = pins.get(i).getLatLng();
+      map.setView(point, Math.max(map.getZoom(),day===1 && (i===1 || i===2)?16:map.getZoom()), {animate:false});
+      mapEl.scrollIntoView({block:'nearest'});
+    }
+  }
+  function fitMap() {
+    if (!map || !coords.length || !mapEl.clientHeight) return;
+    map.invalidateSize({pan:false});
+    map.fitBounds(coords, {padding:[34,34],maxZoom:16,animate:false});
+  }
+  function draw() {
+    if (!map) return;
+    const stops = days[day][4];
+    overlays.clearLayers();
+    pins = new Map();
+    coords = stops.map(coord).filter(Boolean);
+    for (let i=1;i<stops.length;i++) {
+      const a = coord(stops[i-1]), b = coord(stops[i]);
+      if (a && b) L.polyline([a,b], {color:'#226451',weight:3,dashArray:'5 8',interactive:false}).addTo(overlays);
+    }
+    stops.forEach((s,i) => {
+      const position = coord(s);
+      if (!position) return;
+      const icon = L.divIcon({
+        className: 'dp-pin'+(s[4]==='선택'?' dp-pin-optional':''),
+        html: '<span class="dp-pin-dot">'+(i+1)+'</span>', iconSize:[32,32], iconAnchor:[16,16]
+      });
+      const pin = L.marker(position,{icon,title:(i+1)+'. '+s[1],keyboard:true}).addTo(overlays);
+      pin.on('click', () => mark(i,'map'));
+      pin.getElement()?.setAttribute('aria-label',(i+1)+'. '+s[1]);
+      pins.set(i,pin);
+    });
+    fitMap();
+  }
+  function count() {
+    const steps = days[day][4];
+    el('.dp-progress').textContent = steps.filter((_,i)=>done.has(day+':'+i)).length+' / '+steps.length+' 완료';
+  }
+  function render() {
+    const d = days[day];
+    selected=-1;
+    dayButtons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===day)));
+    el('.dp-title').textContent = d[2];
+    el('.dp-summary').textContent = d[3];
+    list.replaceChildren();
+    d[4].forEach((s,i) => {
+      const [when,title,desc,place,status,mode,info,infoLabel] = s;
+      const code = day+':'+i, pos = coord(s);
+      const card = node('li','dp-stop'+(done.has(code)?' dp-done':''));
+      const number = node(pos?'button':'span','dp-n',String(i+1));
+      if (pos) {
+        number.type='button';
+        number.setAttribute('aria-label',title+' 지도에서 보기');
+        number.disabled=!map;
+        number.addEventListener('click',()=>mark(i,'card'));
+      }
+      const body = node('div');
+      const caption = node('div','dp-caption',when);
+      caption.append(node('span','dp-chip'+(['확정','예약','공연'].includes(status)?' dp-fixed':''),status));
+      const links = node('div','dp-links');
+      if (places[place]) {
+        const q = encodeURIComponent(places[place][2]);
+        const kind = {walking:'도보 길찾기',driving:'차량 길찾기',transit:'대중교통 길찾기'}[mode] || '지도 열기';
+        const url = mode ? 'https://www.google.com/maps/dir/?api=1&destination='+q+'&travelmode='+mode : 'https://www.google.com/maps/search/?api=1&query='+q;
+        links.append(link(kind+' ↗',url));
+      }
+      if (info) links.append(link(infoLabel+' ↗',info));
+      body.append(caption,node('strong','',title),node('p','',desc));
+      if (links.childNodes.length) body.append(links);
+      const label = node('label','dp-check');
+      const check = node('input');check.type='checkbox';check.checked=done.has(code);
+      check.setAttribute('aria-label',title+' 완료');
+      check.addEventListener('change',()=>{
+        if (check.checked) done.add(code);else done.delete(code);
+        try {localStorage.setItem(key,JSON.stringify(Array.from(done)));}catch{}
+        card.classList.toggle('dp-done',check.checked);
+        count();
+      });
+      label.append(check);
+      card.append(number,body,label);
+      list.append(card);
+    });
+    count();
+    draw();
+  }
+  fit.addEventListener('click',fitMap);
+  render();
+  const mapCss = document.createElement('link');
+  mapCss.rel = 'stylesheet';
+  mapCss.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+  mapCss.integrity = 'sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=';
+  mapCss.crossOrigin = 'anonymous';
+  document.head.append(mapCss);
+  const mapScript = document.createElement('script');
+  mapScript.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+  mapScript.integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';
+  mapScript.crossOrigin = 'anonymous';
+  const failed = () => {
+    el('.dp-fallback').textContent = '지도를 불러오지 못했어요. 아래 카드의 길찾기를 이용해 주세요.';
+  };
+  mapScript.onerror = failed;
+  mapCss.onerror = failed;
+  let cssReady=false, scriptReady=false;
+  function startMap() {
+    if (!cssReady || !scriptReady || map) return;
+    mapEl.replaceChildren();
+    map = L.map(mapEl, {scrollWheelZoom:false, attributionControl:true});
+    map.attributionControl.setPrefix(false);
+    map.setView([33.59,130.42],13);
+    const tiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+      maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+    const legend=hint.textContent;
+    tiles.on('tileerror',()=>{hint.textContent='지도 배경이 안 보이면 카드의 길찾기를 열어주세요.';});
+    tiles.on('tileload',()=>{hint.textContent=legend;});
+    overlays = L.layerGroup().addTo(map);
+    fit.hidden=false;
+    if (typeof ResizeObserver === 'function') {
+      let wasVisible = !!mapEl.clientHeight;
+      new ResizeObserver(()=>{
+        const visible=!!mapEl.clientHeight;
+        if (visible && !wasVisible) fitMap();
+        wasVisible=visible;
+      }).observe(mapEl);
+    }
+    render();
+  }
+  mapCss.onload=()=>{cssReady=true;startMap();};
+  mapScript.onload=()=>{scriptReady=true;startMap();};
+  document.head.append(mapScript);
+})(panels.itinerary, [["12/27","일","도착 · 렌터카 픽업","09:30 후쿠오카 도착 → 10:30 렌터카 픽업. 입국이 늦어지면 관광보다 렌터카 접수를 먼저.",[["09:30","후쿠오카공항 국제선 도착","입국 수속과 짐을 챙긴 뒤 국제선 1층 ORIX 카운터로.","airport","확정",""],["10:30","ORIX 렌터카 픽업","공항 카운터에서 접수하고 셔틀로 영업소 이동. 카시트는 실제 모델의 사용 범위를 확인하고 출발.","orix","예약","","https://car.orix.co.jp/shops/?shops_pk=1391","영업소 안내"],["이후","첫날 숙소","픽업이 늦어지면 중간 일정은 빼고 숙소로. 정확한 위치는 기존 링크로 확인.","","기본","","https://maps.app.goo.gl/gvKCVAJcT6tcjM7k8","숙소 지도"]]],["12/28","월","아프리칸 사파리 · 하카타","오전은 사파리, 오후는 반납 우선. 16:00까지 공항 터미널이 아닌 ORIX 영업소에 도착.",[["오전","아프리칸 사파리","정글버스는 오전 회차부터 확인. 표가 없으면 걸어서 보는 동물 구역을 먼저 고려.","safari","추천","driving","https://africansafari.co.jp/opentime/","영업시간"],["반납 전","ENEOS 주유","반납점 근처 半道橋 2-8-28. 주유소 안내는 픽업할 때 받은 지침을 우선.","fuel","추천","driving","https://eneos-ss.com/search/ss/pc/detail.php?SCODE=700502","주유소 안내"],["16:00까지","ORIX 렌터카 반납","半道橋 2-9-34 영업소로. 주유할 시간이 없으면 반납점에서 거리 기준 연료비 정산 가능.","orix","예약","driving","https://car.orix.co.jp/shops/?shops_pk=1391","영업소 안내"],["이후","컴포트호텔 하카타","짐이 많으면 반납점에서 택시로 이동하는 편이 편해요.","hotel","기본","driving"]]],["12/29","화","텐진 · 다이묘 쇼핑","ONE FUKUOKA BLDG.에서 시작해 다이묘로 걸어가면 같은 길을 덜 돌아요.",[["출발","하카타역","지하철 공항선으로 텐진역 이동.","hakata","기본","walking"],["오전","베이프 · ONE FUKUOKA BLDG. 2F","한정 티셔츠 먼저 보기. 같은 건물 4층 이토야는 여유가 있을 때.","tenjin","추천","transit"],["점심 이후","팔라스 후쿠오카","다이묘 1-1-31. 연말 운영시간과 한정 제품 재고는 미확인.","palace","추천","walking","https://palaceskateboards.com/shops/fukuoka","매장 안내"],["여유 있으면","베이프 · 다이묘점","ONE 매장과 다른 지점. 다이묘 1-11-28.","daimyo","선택","walking"],["저녁","하나미도리 텐진 니시도리","미즈타키 저녁 후보. 예약하지 않았어요.","dinner","선택","walking","https://www.hanamidori.net/stores/0927240502/","식당 안내"]]],["12/30","수","펭귄 퍼레이드 · 토끼","12:45 펭귄 퍼레이드가 핵심. 오후 동물의 숲은 날씨와 체력을 보고 결정.",[["오전","JR 하카타역","JR 가시이역에서 환승. 성인 하카타 왕복·수족관 입장권 3,240엔. 연말 열차 시간 확인.","hakata","기본","walking","https://www.jrkyushu.co.jp/railway/kaitei/pdf/241217_unchinkaitei_guidebook.pdf#page=19","JR 요금"],["환승","JR 가시이역","니시테쓰가 아닌 JR 가시이역. 가시이선 우미노나카미치역에서 하차.","kashii","기본","transit"],["12:45","마린월드 · 펭귄 퍼레이드","12:45 전에 해양동물섬으로. 1층 Reilly에서 이른 점심 또는 입장 포함 미취학 퀴즈 예매권(700엔)도 선택 가능.","marine","공연","transit","https://marine-world.jp/show_schedule/post-9377/","공연 시간표"],["오후","해변공원 · 동물의 숲","토끼 구역. 피곤하거나 비가 오면 패스. JR 묶음권으로 사이토자키역에서 출발하려면 추가 구간 정산을 먼저 확인.","forest","선택","walking","https://uminaka-park.jp/facility/animal/","공원 안내"]]],["12/31","목","이른 아침 귀국","택시로 국제선 06:35 전 도착 목표. 면세 확인이 있다면 더 일찍.",[["06시경","컴포트호텔 하카타 출발","새벽 택시는 전날까지 출발 시각과 짐 2개·유모차 적재 가능 여부 확인. 아직 예약되지 않았어요.","hotel","권장",""],["06:35까지","후쿠오카공항 국제선","국내선이 아닌 국제선 터미널. 택시 예약 여부와 동행인 귀국편을 각자 확인.","airport","목표","driving"],["08:35","대한항공 KE778 출발","후쿠오카 국제선 → 10:10 인천 T2. 재발행된 항공권 기준.","","확정",""]]]], {"airport":[33.58513,130.44417,"福岡空港 国際線旅客ターミナル"],"orix":[33.582147,130.442472,"オリックスレンタカー 福岡空港国際線ターミナル店 福岡市博多区半道橋2-9-34"],"fuel":[33.581624,130.442249,"ENEOS オブリステーション福岡南バイパス 福岡市博多区半道橋2-8-28"],"hotel":[33.590935,130.418336,"コンフォートホテル博多 福岡市博多区博多駅前2-1-1"],"safari":[33.354,131.41144,"九州自然動物公園 アフリカンサファリ 駐車場"],"hakata":[33.59,130.42056,"JR博多駅"],"tenjin":[33.590944,130.399806,"BAPE STORE ONE FUKUOKA BLDG 福岡 天神"],"palace":[null,null,"PALACE SKATEBOARDS FUKUOKA 福岡市中央区大名1-1-31"],"daimyo":[null,null,"BAPE STORE 福岡 福岡市中央区大名1-11-28"],"dinner":[33.5896915,130.396243,"博多華味鳥 天神西通り店 福岡市中央区天神2-7-9"],"kashii":[33.65917,130.44389,"JR香椎駅"],"marine":[33.661,130.3637,"マリンワールド海の中道"],"forest":[33.660308,130.349456,"海の中道海浜公園 動物の森"]});
+if (initialTab === 'daily-plan') selectTab('itinerary');
 
 </script></body></html>
 
