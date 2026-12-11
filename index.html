@@ -520,7 +520,7 @@ panels.schedule.innerHTML=`
  <h2>✈️ 항공과 렌트, 확정 일정 한눈에</h2>
  <p>12월 27일 아침 출국, 12월 31일 아침 귀국.<br>렌터카는 27일 10:30부터 28일 16:00까지 이용해요.</p>
  <div class="trip-tags"><span>항공 일정 확정</span><span>ORIX 예약 확정</span><span>T2 발렛 예약</span></div>
- <nav class="valet-jumps" aria-label="공항 준비 바로가기"><a href="#departure-checklist">🎒 보조배터리 준비 ↓</a><a href="#trip-valet">🚘 발렛 예약·이용 안내 ↓</a><a href="#valet-dropoff">맡기는 위치 ↓</a><a href="#valet-pickup">찾는 위치 ↓</a></nav>
+ <nav class="valet-jumps" aria-label="출발·운전 준비 바로가기"><a href="#departure-checklist">🎒 보조배터리 준비 ↓</a><a href="#trip-valet">🚘 발렛 예약·이용 안내 ↓</a><a href="#valet-dropoff">맡기는 위치 ↓</a><a href="#valet-pickup">찾는 위치 ↓</a><a href="#expressway-guide">고속도로 운전 유의사항 ↓</a></nav>
  <p>모든 날짜·시간은 현지 기준이에요. 한국과 일본은 모두 UTC+9로 시차가 없어요.</p>
 </div>
 <section class="trip-section" aria-labelledby="trip-flights-title">
@@ -650,6 +650,23 @@ panels.schedule.innerHTML=`
   <p>차량의 ETC 단말기는 포함되어 있지만, ETC 카드 대여는 예약에 포함되지 않았어요. <time datetime="2026-10-15T15:10:00+09:00">10/15 15:10 (JST)</time> 공식 문의를 보냈고 답변을 기다리는 중이에요. 이메일 또는 전화로 회신될 수 있어요.</p>
   <p>카드 대여가 가능하면 <b>¥550 추가</b>, 렌트비와 합쳐 <b>¥18,770</b>이에요. 연료비·통행료는 별도이며, 카드 확보 여부는 답변 후 확정해야 해요.</p>
  </aside>
+ <section id="expressway-guide" class="trip-card" aria-labelledby="expressway-title" style="scroll-margin-top:130px">
+  <h3 id="expressway-title">고속도로 운전 유의사항</h3>
+  <p><strong>12/28 아프리칸 사파리 가는 날</strong>에는 출발 전 iHighway에서 九州(규슈)를 선택해 오이타 방면 통제를 확인하세요. 후쿠오카 시내가 맑아도 산길과 다리 위는 얼 수 있어요. 일반 타이어라면 눈이나 결빙이 있는 길로 들어가지 말고, 通行止(통행금지)나 冬用タイヤ規制(겨울용 타이어 규제)가 뜨면 장비와 경로를 다시 확인하세요.</p>
+  <div class="trip-actions"><a href="https://ihighway.jp/" target="_blank" rel="noopener">규슈 실시간 교통정보</a><a href="https://www.w-nexco.co.jp/lp/ooita/information/root.html" target="_blank" rel="noopener">오이타 안개·눈 통제 구간</a></div>
+  <h4>요금소에서 차로 고르기</h4>
+  <ul class="trip-list">
+   <li><strong>ETC 카드를 받았다면</strong> 픽업할 때 직원과 함께 단말기의 카드 인식을 확인하세요. ETC 차로는 진입 전에 <strong>시속 20km 이하</strong>로 줄이고, 앞차와 간격을 둔 채 내 차의 차단기가 열린 뒤 통과하세요. 열리지 않으면 그 자리에 멈춰 후진하지 말고 직원 안내를 기다리세요.</li>
+   <li><strong>카드가 없다면</strong> 내비에서 ETC 전용 입구와 스마트 IC를 피해 경로를 잡으세요. 一般(일반) 표시 차로를 이용하고, 입구에서 통행권이 나오면 출구의 일반 차로에서 정산할 때까지 보관하세요. 입구에서 요금을 받는 곳은 그 자리에서 결제해요.</li>
+  </ul>
+  <h4>합류부터 출구까지</h4>
+  <ul class="trip-list">
+   <li><strong>합류·주행</strong> 가속 차로에서 본선 흐름에 맞춰 속도를 조절하고, 방향지시등을 켠 뒤 거울과 사각지대를 확인해 합류하세요. 기본 주행은 왼쪽, 추월은 오른쪽이에요. 추월 후에는 왼쪽으로 복귀하고 구간별 속도 표지와 전광판을 따르세요.</li>
+   <li><strong>분기·출구</strong> JCT는 고속도로끼리 갈라지는 분기점, 出口는 출구예요. 방면과 출구 번호를 미리 확인하세요. 놓쳤다면 급하게 차선을 가로지르거나 후진하지 말고 다음 출구까지 진행하세요.</li>
+   <li><strong>사고·고장</strong> 가능하면 비상등을 켜고 갓길이나 비상주차대에 정차하세요. 뒤에서 오는 차를 살핀 뒤 아이와 함께 가드레일 밖 등 안전한 곳으로 대피하세요. 부상자는 119, 교통사고는 경찰 110에 신고하고 도로명·진행 방향·도로변 거리표시를 알려주세요. 안전을 확보한 뒤 ORIX에도 연락하세요.</li>
+  </ul>
+  <div class="trip-actions"><a href="https://www.driveplaza.com/safetydrive/etc/howto.html" target="_blank" rel="noopener">NEXCO ETC 통과 안내</a><a href="https://global.w-nexco.co.jp/kr/trafficrule/trouble.html" target="_blank" rel="noopener">고속도로 긴급 안내 · 한국어</a></div>
+ </section>
  <details class="trip-details"><summary>렌터카 취소 수수료 일정</summary><ul class="trip-list">
   <li>12월 20일까지: 무료</li>
   <li>12월 21–24일: 기본 대여료의 20%</li>
@@ -803,10 +820,10 @@ renderWeather(Array.from({length:5},(_,i)=>shiftDate('2026-12-27',i)),'fukuoka',
 if(initialTab==='weather'){weatherActive=true;loadWeather()}
 function showPhotoAnchor(){const id=location.hash.slice(1);if(!['photo-spots','gundam-coke-photo'].includes(id))return false;selectTab('stores');requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start'}));return true}
 showPhotoAnchor();
-const valetAnchors=new Set(['departure-checklist','trip-valet','valet-dropoff','valet-pickup','valet-payment']);
-function showValetAnchor(){const id=location.hash.slice(1);if(!valetAnchors.has(id))return false;selectTab('schedule');requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start'}));return true}
-window.addEventListener('hashchange',()=>{if(showPhotoAnchor()||showRestaurantAnchor()||showValetAnchor())return;const id=location.hash.slice(1);if(!defs.some(([key])=>key===id))return;selectTab(id);if(id==='weather'){weatherActive=true;loadWeather()}window.scrollTo({top:0,behavior:'smooth'})});
-showValetAnchor();
+const scheduleAnchors=new Set(['expressway-guide','departure-checklist','trip-valet','valet-dropoff','valet-pickup','valet-payment']);
+function showScheduleAnchor(){const id=location.hash.slice(1);if(!scheduleAnchors.has(id))return false;selectTab('schedule');requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:'start'}));return true}
+window.addEventListener('hashchange',()=>{if(showPhotoAnchor()||showRestaurantAnchor()||showScheduleAnchor())return;const id=location.hash.slice(1);if(!defs.some(([key])=>key===id))return;selectTab(id);if(id==='weather'){weatherActive=true;loadWeather()}window.scrollTo({top:0,behavior:'smooth'})});
+showScheduleAnchor();
 
 
 (function setupDaily(root, days, places) {
