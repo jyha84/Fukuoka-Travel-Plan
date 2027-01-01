@@ -138,7 +138,7 @@ button.dp-n{cursor:pointer}
 .dp-note{color:#52665c;font-size:11px;line-height:1.5;margin:12px 0 0}
 #daily-plan :focus-visible{outline:2px solid #a04a32;outline-offset:2px}
 .dp-map .leaflet-control-attribution{font-size:9px}
-</style></head><body><header><main style="padding:0 16px"><div>🧳 2026.12 · 가족여행</div><h1>후쿠오카 여행 계획</h1><p>2026.12.27–31 · 항공·렌트 · 쇼핑 · 맛집 · 날씨<br>체크한 항목은 이 기기에 자동 저장돼요.</p></main></header><main><p class="foot"><b>명란은 정말 후쿠오카 명물인가요? 네.</b> 후쿠오카현 공식 관광 안내는 후쿠오카를 명란의 발상지이자 일본 최대 생산·소비 지역으로 소개합니다. <a href="https://www.crossroadfukuoka.jp/en/articles/gourmet" target="_blank" rel="noopener">근거 보기 ↗</a><br>선물은 <b>여럿에게 멘베이</b>, <b>요리 좋아하는 분에게 명란 캔·참치 캔</b>, <b>가까운 분에게 냉장 명란젓</b>을 추천해요. 냉장 명란은 귀국 직전 구입해 보관 온도와 반입 요건을 확인하세요. 하카타역·공항 선물 매장이나 브랜드 직영점에서 찾기 쉽고, 매장별 재고는 달라요.</p><section><h2>📍 숙소와 패션 쇼핑 장소</h2><section id="tax-guide" aria-labelledby="tax-guide-title">
+</style></head><body><header><main style="padding:0 16px"><div>🧳 2026.12 · 가족여행</div><h1>후쿠오카 여행 계획 &amp; 기록</h1><p>2026.12.27–31 · 항공·렌트 · 쇼핑 · 맛집 · 날씨<br>체크한 항목은 이 기기에 자동 저장돼요.</p><a href="actual-itinerary.html" style="display:inline-block;margin-top:12px;background:#2e6651;color:white;border-radius:10px;padding:8px 14px;font-weight:800;text-decoration:none;font-size:14px">✅ 실제 실행 일정 보기 →</a></main></header><main><p class="foot"><b>명란은 정말 후쿠오카 명물인가요? 네.</b> 후쿠오카현 공식 관광 안내는 후쿠오카를 명란의 발상지이자 일본 최대 생산·소비 지역으로 소개합니다. <a href="https://www.crossroadfukuoka.jp/en/articles/gourmet" target="_blank" rel="noopener">근거 보기 ↗</a><br>선물은 <b>여럿에게 멘베이</b>, <b>요리 좋아하는 분에게 명란 캔·참치 캔</b>, <b>가까운 분에게 냉장 명란젓</b>을 추천해요. 냉장 명란은 귀국 직전 구입해 보관 온도와 반입 요건을 확인하세요. 하카타역·공항 선물 매장이나 브랜드 직영점에서 찾기 쉽고, 매장별 재고는 달라요.</p><section><h2>📍 숙소와 패션 쇼핑 장소</h2><section id="tax-guide" aria-labelledby="tax-guide-title">
 <div class="heritage-hero"><span class="heritage-eyebrow">2026.11.1 시행 · 12/31 귀국용</span><h2 id="tax-guide-title">🧾 쇼핑 · 면세 환급 총정리</h2><p><b>세금 포함 결제 → 구매 등록 → 12/31 공항에서 짐 부치기 전 세관 확인 → 환급</b></p><div class="heritage-links"><a href="#tax-rules">신제도 3단계 ↓</a><a href="#tax-hakata">12/28 하카타 ↓</a><a href="#tax-tenjin">12/29 텐진·다이묘 ↓</a><a href="#tax-airport">12/31 공항 ↓</a><a href="#tax-checklist">체크리스트 ↓</a></div></div>
 <div class="trip-card" id="tax-rules" style="scroll-margin-top:100px"><h3>01 · 쇼핑 당일: 구매·면세 등록</h3><ol class="trip-list">
 <li><b>매장에서 결제:</b> 단기체류 관광객은 여권 원본을 제시하고 세금 포함 금액으로 결제해요. 한큐·PIE VAT 등은 결제 카드 명의와 여권이 일치해야 하므로 본인 명의 카드 지참. 같은 면세점·같은 날 세전 5,000엔 이상이 기본이며 공용 카운터 가맹점만 합산 가능해요.</li>
@@ -479,13 +479,14 @@ const fashionSection=byTitle('패션 쇼핑 후보');
 const intro=main.querySelector(':scope > .foot');
 const footer=main.querySelector(':scope > .foot:last-child');
 const nav=document.createElement('div');nav.className='page-tabs';nav.setAttribute('role','tablist');nav.setAttribute('aria-label','여행 정보');
-const defs=[['itinerary','🗓️ 실제 일정'],['schedule','✈️ 항공·렌트'],['shopping','🛍️ 쇼핑'],['stores','📍 지도·매장'],['heritage','🍜 맛집·노포'],['stay','🏨 숙소·패션'],['tax','🧾 면세'],['weather','🌤️ 날씨·옷차림']];
+const defs=[['actual','✅ 실제 실행 일정'],['itinerary','🗓️ 기존 계획'],['schedule','✈️ 항공·렌트'],['shopping','🛍️ 쇼핑'],['stores','📍 지도·매장'],['heritage','🍜 맛집·노포'],['stay','🏨 숙소·패션'],['tax','🧾 면세'],['weather','🌤️ 날씨·옷차림']];
 const panels={};
 defs.forEach(([id,label])=>{
  const button=document.createElement('button');button.type='button';button.id='tab-'+id;button.textContent=label;button.setAttribute('role','tab');button.setAttribute('aria-controls','panel-'+id);button.dataset.tab=id;nav.append(button);
  const panel=document.createElement('div');panel.id='panel-'+id;panel.className='page-panel';panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',button.id);panels[id]=panel;
 });
 main.prepend(nav);Object.values(panels).forEach(p=>main.append(p));
+panels.actual.innerHTML="<div class=\"trip-hero\"><div class=\"trip-eyebrow\">FUKUOKA · 2026.12.27–31 · 여행 완료</div><h2>🗓️ 실제 실행 일정</h2><p>사진·대화와 영수증으로 확인한 실제 4박 5일 동선. 유후인·렌터카 계획은 취소하고 하카타와 텐진 중심으로 여행했어요.</p><div class=\"trip-actions\"><a href=\"actual-itinerary.html\" style=\"display:inline-block;padding:12px 15px;background:#2e6651;color:#fff;border-radius:12px;font-weight:800\">실제 일정 전체 보기 →</a><a href=\"#itinerary\">기존 여행 계획</a><a href=\"shopping-archive.html\">구매 제품 정가·실측</a></div></div><article class=\"trip-card\"><h3>DAY 01 · 12/27 (일) · 하카타 · 캐널시티</h3><p>후쿠오카 국제공항 → 하카타역 → 코메다커피 → 캐널시티 하카타 → 노코 우동 캐널시티점 (13:11, ¥3,059) → 노스페이스 → 하카타 숙소</p><div class=\"trip-actions\"><a href=\"actual-itinerary.html#day-01\">상세 동선·영수증 →</a></div></article><article class=\"trip-card\"><h3>DAY 02 · 12/28 (월) · 하카타 · 나카스</h3><p>미뇽 하카타역 (10:45, ¥522) → 히츠마부시 빈초 나카스카와바타점 (14:47, ¥9,470) → 하카타 한큐 BREEZE TERRACE (18:08, ¥3,448) → 이몬네 하카타 마루이 (19:15, ¥790) → 야키토리·교자 1010 (21:09, ¥7,683)</p><div class=\"trip-actions\"><a href=\"actual-itinerary.html#day-02\">상세 동선·영수증 →</a></div></article><article class=\"trip-card\"><h3>DAY 03 · 12/29 (화) · 텐진 · 다이묘 쇼핑</h3><p>미나 텐진 GU → 원 후쿠오카 빌딩 일대 → 파타고니아 · 몽벨 → 나나미카 → 노스페이스 → 팔라스 · 베이프 · XLARGE → 숙소</p><div class=\"trip-actions\"><a href=\"actual-itinerary.html#day-03\">상세 동선·영수증 →</a></div></article><article class=\"trip-card\"><h3>DAY 04 · 12/30 (수) · 텐진 · 하카타 쇼핑</h3><p>텐진 원빌딩 일대 → 텐진역 → 하카타역 → 하카타 한큐 노스페이스 키즈 → 아뮤플라자 · 핸즈 → 면세 등록 → 오레노야키니쿠 하카타 (19:38, ¥18,866) → 가챠</p><div class=\"trip-actions\"><a href=\"actual-itinerary.html#day-04\">상세 동선·영수증 →</a></div></article><article class=\"trip-card\"><h3>DAY 05 · 12/31 (목) · 귀국</h3><p>GO 택시 → 후쿠오카 국제공항 → 대한항공 KE778 → 인천공항 T2</p><div class=\"trip-actions\"><a href=\"actual-itinerary.html#day-05\">상세 동선·영수증 →</a></div></article><div class=\"trip-card\"><h3>🧾 확인된 영수증 7장 · ¥43,838</h3><p>식비 ¥40,390 · 아동복 ¥3,448. 전체 여행비가 아닌 확인된 영수증 합계예요. 시간은 결제 시각 기준이며 정확한 GPS 동선은 공개하지 않았어요.</p></div>";
 panels.tax.append(tax);panels.stay.append(stay,fashionSection);panels.stores.append(map,shopsSection);
 // Public photo location; the marker identifies the vending machine, not an exact camera position.
 const photoSection=document.createElement('section');photoSection.id='photo-spots';photoSection.style.scrollMarginTop='24px';photoSection.setAttribute('aria-labelledby','photo-spots-title');
@@ -556,7 +557,7 @@ function selectTab(id,focus=false){defs.forEach(([key])=>{const b=document.getEl
 nav.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b){selectTab(b.dataset.tab);window.scrollTo({top:0,behavior:'smooth'})}});
 nav.addEventListener('keydown',e=>{const idx=defs.findIndex(([id])=>'tab-'+id===document.activeElement.id);if(idx<0)return;let n;if(e.key==='ArrowRight')n=(idx+1)%defs.length;if(e.key==='ArrowLeft')n=(idx+defs.length-1)%defs.length;if(e.key==='Home')n=0;if(e.key==='End')n=defs.length-1;if(n!==undefined){e.preventDefault();selectTab(defs[n][0],true)}});
 const initialTab=location.hash.slice(1);
-selectTab(defs.some(([id])=>id===initialTab)?initialTab:(initialTab?'schedule':'itinerary'));
+selectTab(defs.some(([id])=>id===initialTab)?initialTab:(initialTab?'schedule':'actual'));
 
 
 // Reservation details intentionally exclude booking references and personal contact data.
@@ -920,7 +921,7 @@ showTaxAnchor();
 (function setupDaily(root, days, places) {
   root.innerHTML = `<section id="daily-plan" aria-labelledby="daily-plan-title">
     <div class="dp-hero"><p class="dp-kicker">FUKUOKA · DEC 27–31, 2026</p>
-    <h2 id="daily-plan-title">후쿠오카 실제 일정</h2><p class="dp-lead">날짜를 누르면 지도와 일정표가 함께 바뀌어요.</p></div>
+    <h2 id="daily-plan-title">후쿠오카 기존 여행 계획</h2><p class="dp-lead">출발 전 작성한 계획을 보존했어요. 실제로 다녀온 일정은 <a href="#actual">실제 실행 일정</a>에서 확인하세요.</p></div>
     <div class="dp-map" aria-label="선택한 날짜의 여행 지도"><p class="dp-fallback">지도를 불러오는 중이에요. 아래 일정과 길찾기는 바로 이용할 수 있어요.</p></div>
     <div class="dp-mapbar"><span class="dp-map-hint">점선은 방문 순서예요. 실제 경로는 아래 길찾기에서 확인하세요.</span><button type="button" class="dp-fit" hidden>전체 보기</button></div>
     <div class="dp-body"><div class="dp-days" role="group" aria-label="일정 날짜"></div>
